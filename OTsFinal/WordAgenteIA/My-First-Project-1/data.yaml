@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['MAP-ALFILER', 'MAP-PIN']
+
+roboflow:
+  workspace: pamelas-workspace-h0jhg
+  project: my-first-project-pyzgz
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pamelas-workspace-h0jhg/my-first-project-pyzgz/dataset/1

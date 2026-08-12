@@ -1,0 +1,18 @@
+2026/07/27-07:29:48.798 8608 Reusing MANIFEST D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\aut-afectacion\browser_data\Default\Session Storage/MANIFEST-000001
+2026/07/27-07:29:48.831 8608 Recovering log #1530
+2026/07/27-07:29:48.844 8608 Reusing old log D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\aut-afectacion\browser_data\Default\Session Storage/001530.log 
+2026/07/27-07:31:48.882 8aac Level-0 table #1534: started
+2026/07/27-07:31:48.900 8aac Level-0 table #1534: 35028 bytes OK
+2026/07/27-07:31:48.905 8aac Delete type=0 #1530
+2026/07/27-07:31:48.909 8aac Compacting 4@0 + 1@1 files
+2026/07/27-07:31:48.929 8aac Generated table #1535@0: 59 keys, 68250 bytes
+2026/07/27-07:31:48.929 8aac Compacted 4@0 + 1@1 files => 68250 bytes
+2026/07/27-07:31:48.932 8aac compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/07/27-07:31:48.935 8aac Delete type=2 #1525
+2026/07/27-07:31:48.935 8aac Delete type=2 #1527
+2026/07/27-07:31:48.935 8aac Delete type=2 #1529
+2026/07/27-07:31:48.935 8aac Delete type=2 #1531
+2026/07/27-07:31:48.935 8aac Delete type=2 #1534
+2026/07/27-07:33:48.897 8aac Level-0 table #1537: started
+2026/07/27-07:33:48.914 8aac Level-0 table #1537: 18751 bytes OK
+2026/07/27-07:33:48.919 8aac Delete type=0 #1533

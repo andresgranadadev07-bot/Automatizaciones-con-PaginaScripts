@@ -1,0 +1,97 @@
+07:24:44 | ============================================================
+07:24:44 | INICIANDO VERIFICACIÓN DE CIERRES
+07:24:44 | ============================================================
+07:24:44 | Día: Friday 31/07/2026
+07:24:44 | Fechas a verificar: 30/07/2026
+07:25:12 | Excel abierto en segundo plano: cierres X tipo de trabajo.xlsx
+07:25:12 | Lanzando Refresh All (esto tarda entre 2 y 5 minutos)...
+07:25:34 |   Refrescando... (0s transcurridos)
+07:25:41 |   Refrescando... (6s transcurridos)
+07:25:46 |   Refrescando... (12s transcurridos)
+07:25:51 |   Refrescando... (17s transcurridos)
+07:25:56 |   Refrescando... (22s transcurridos)
+07:26:01 |   Refrescando... (27s transcurridos)
+07:26:07 |   Refrescando... (32s transcurridos)
+07:26:12 |   Refrescando... (37s transcurridos)
+07:26:17 |   Refrescando... (42s transcurridos)
+07:26:22 |   Refrescando... (47s transcurridos)
+07:26:27 |   Refrescando... (52s transcurridos)
+07:26:32 |   Refrescando... (57s transcurridos)
+07:26:37 |   Refrescando... (62s transcurridos)
+07:26:42 |   Refrescando... (67s transcurridos)
+07:26:47 |   Refrescando... (73s transcurridos)
+07:26:53 |   Refrescando... (78s transcurridos)
+07:26:58 |   Refrescando... (83s transcurridos)
+07:27:03 |   Refrescando... (88s transcurridos)
+07:27:08 |   Refrescando... (93s transcurridos)
+07:27:13 |   Refrescando... (98s transcurridos)
+07:27:18 |   Refrescando... (103s transcurridos)
+07:27:24 |   Refrescando... (109s transcurridos)
+07:27:29 |   Refrescando... (114s transcurridos)
+07:27:34 |   Refrescando... (119s transcurridos)
+07:27:39 |   Refrescando... (125s transcurridos)
+07:27:44 |   Refrescando... (130s transcurridos)
+07:27:50 |   Refrescando... (135s transcurridos)
+07:27:55 |   Refrescando... (140s transcurridos)
+07:28:00 |   Refrescando... (145s transcurridos)
+07:28:05 |   Refrescando... (150s transcurridos)
+07:28:19 |   Refresh completado en ~164s
+07:28:29 | 
+[1/3] Verificando hoja: RR
+07:28:53 |   → INCORRECTO: La fecha más reciente en la tabla es 28/07/2026, pero se esperaba 30/07/2026. Faltan 2 día(s) de cierre.
+07:28:53 | 
+[2/3] Verificando hoja: WFM
+07:29:19 |   → INCORRECTO: La fecha más reciente en la tabla es 29/07/2026, pero se esperaba 30/07/2026. Faltan 1 día(s) de cierre.
+07:29:19 | 
+[3/3] Verificando hoja: Marcaciones
+07:29:29 |   → INCORRECTO: La fecha más reciente en la tabla es 20260728, pero se esperaba 20260730. Faltan 2 día(s) de cierre.
+07:29:29 | 
+Archivo guardado.
+07:29:33 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Viernes 31/07/2026
+  Ejecutado: 31/07/2026 07:29:33
+  Fechas esperadas: 30/07/2026
+=================================================================
+
+  HOJA: RR
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 28/07/2026
+  Detalle: La fecha más reciente en la tabla es 28/07/2026, pero se esperaba 30/07/2026. Faltan 2 día(s) de cierre.
+  Fechas faltantes: 30/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: WFM
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 29/07/2026
+  Detalle: La fecha más reciente en la tabla es 29/07/2026, pero se esperaba 30/07/2026. Faltan 1 día(s) de cierre.
+  Fechas faltantes: 30/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: Marcaciones
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 20260728
+  Detalle: La fecha más reciente en la tabla es 20260728, pero se esperaba 20260730. Faltan 2 día(s) de cierre.
+  Fechas faltantes: 20260730
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ❌ PROBLEMAS EN: RR, WFM, Marcaciones
+=================================================================
+
+07:29:33 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260731.txt
+07:29:33 | RESUMEN: ❌ PROBLEMAS EN: RR, WFM, Marcaciones
+07:29:33 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+07:29:36 | Resultados enviados al panel.
+07:29:36 | 
+⚠ PROBLEMAS EN: RR, WFM, Marcaciones
+07:29:36 | 
+Enviando correo de notificación...
+07:30:02 | ✅ Correo enviado a: diana.aristizabalg@claro.com.co
+07:30:02 | ✅ Correo enviado correctamente.
+07:30:02 | 
+✅ Proceso finalizado.

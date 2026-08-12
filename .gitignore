@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Variables de entorno / secretos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Selenium / automatizaciones
+screenshots/
+capturas/
+
+# Excel temporales
+~$*.xlsx
+~$*.xls
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Sesiones de WhatsApp
+CierresAuto/sesion_whatsapp/session/
+
+# Resultados de entrenamiento
+OTsFinal/WordAgenteIA/runs/
+
+# Archivos Excel pesados
+autBrown/*.xlsx

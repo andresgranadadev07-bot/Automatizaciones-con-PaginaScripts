@@ -1,0 +1,33 @@
+{
+  "todos_correctos": false,
+  "fecha_verificacion": "06/08/2026",
+  "fechas_esperadas": [
+    "05/08/2026"
+  ],
+  "hojas": [
+    {
+      "hoja": "RR",
+      "estado": "INCORRECTO",
+      "detalle": "La fecha más reciente en la tabla es 03/08/2026, pero se esperaba 05/08/2026. Faltan 2 día(s) de cierre.",
+      "fechas_faltantes": [
+        "05/08/2026"
+      ]
+    },
+    {
+      "hoja": "WFM",
+      "estado": "INCORRECTO",
+      "detalle": "La fecha más reciente en la tabla es 04/08/2026, pero se esperaba 05/08/2026. Faltan 1 día(s) de cierre.",
+      "fechas_faltantes": [
+        "05/08/2026"
+      ]
+    },
+    {
+      "hoja": "Marcaciones",
+      "estado": "INCORRECTO",
+      "detalle": "La fecha más reciente en la tabla es 20260804, pero se esperaba 20260805. Faltan 1 día(s) de cierre.",
+      "fechas_faltantes": [
+        "05/08/2026"
+      ]
+    }
+  ]
+}

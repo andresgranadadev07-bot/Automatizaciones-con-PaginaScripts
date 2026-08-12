@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador – Instalaciones Android TV</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f0f4f8;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 24px rgba(31,56,100,.13);
+      width: 100%;
+      max-width: 580px;
+      overflow: hidden;
+    }
+    .card-header {
+      background: linear-gradient(135deg, #1F3864 0%, #2E75B6 100%);
+      padding: 26px 32px 20px;
+      color: #fff;
+    }
+    .card-header .icon { font-size: 2rem; margin-bottom: 8px; }
+    .card-header h1 { font-size: 1.2rem; font-weight: 700; line-height: 1.3; }
+    .card-header p  { font-size: .83rem; opacity: .82; margin-top: 5px; line-height: 1.5; }
+
+    .card-body { padding: 26px 32px; }
+
+    .section-title {
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+      color: #64748b;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .field {
+      margin-bottom: 20px;
+    }
+    .field label {
+      display: block;
+      font-size: .78rem;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 5px;
+    }
+    .field input[type="date"] {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1.5px solid #d1d9e6;
+      border-radius: 7px;
+      font-size: .85rem;
+      color: #1e293b;
+      background: #f8fafc;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .field input[type="date"]:focus {
+      border-color: #2E75B6;
+      background: #fff;
+    }
+
+    .filtros-dinamicos {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+
+    .aliados-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .chip-aliado {
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1.5px solid #d1d9e6;
+      background: #fff;
+      color: #475569;
+      font-size: .82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .15s;
+      user-select: none;
+    }
+    .chip-aliado:hover { border-color: #2E75B6; color: #1e293b; }
+    .chip-aliado.active {
+      background: #2E75B6;
+      border-color: #2E75B6;
+      color: #fff;
+    }
+    .chip-aliado.todos.active {
+      background: #1F3864;
+      border-color: #1F3864;
+    }
+
+    .ciudades-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .ciudades-label {
+      font-size: .75rem;
+      font-weight: 600;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+    .btn-todas-ciudades {
+      font-size: .72rem;
+      color: #2E75B6;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      padding: 0;
+    }
+    .btn-todas-ciudades:hover { text-decoration: underline; }
+
+    .ciudades-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip-ciudad {
+      padding: 4px 12px;
+      border-radius: 6px;
+      border: 1.5px solid #e2e8f0;
+      background: #fff;
+      color: #475569;
+      font-size: .78rem;
+      cursor: pointer;
+      transition: all .15s;
+      user-select: none;
+    }
+    .chip-ciudad:hover { border-color: #93c5fd; color: #1e293b; }
+    .chip-ciudad.active {
+      background: #dbeafe;
+      border-color: #3b82f6;
+      color: #1d4ed8;
+      font-weight: 600;
+    }
+    .ciudades-empty, .ciudades-loading {
+      font-size: .78rem;
+      color: #94a3b8;
+      font-style: italic;
+    }
+    .ciudades-loading {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .divider { height: 1px; background: #e8edf4; margin: 0 0 20px; }
+
+    .btn-generate {
+      width: 100%;
+      padding: 13px;
+      background: linear-gradient(135deg, #1F3864 0%, #2E75B6 100%);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      font-size: .98rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: opacity .2s, transform .1s;
+      box-shadow: 0 2px 10px rgba(31,56,100,.25);
+    }
+    .btn-generate:hover   { opacity: .92; }
+    .btn-generate:active  { transform: scale(.98); }
+    .btn-generate:disabled { opacity: .55; cursor: not-allowed; }
+
+    .status {
+      margin-top: 16px;
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: .84rem;
+      display: none;
+      align-items: center;
+      gap: 10px;
+    }
+    .status.show  { display: flex; }
+    .status.info  { background:#eff6ff; color:#1d4ed8; border:1px solid #bfdbfe; }
+    .status.ok    { background:#f0fdf4; color:#15803d; border:1px solid #bbf7d0; }
+    .status.error { background:#fef2f2; color:#b91c1c; border:1px solid #fecaca; }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spinner {
+      width:17px; height:17px;
+      border:2.5px solid rgba(255,255,255,.35);
+      border-top-color:#fff;
+      border-radius:50%;
+      animation:spin .7s linear infinite;
+      flex-shrink:0;
+    }
+    @keyframes spin-dark { to { transform: rotate(360deg); } }
+    .spinner-dark {
+      width:14px; height:14px;
+      border:2px solid rgba(30,64,175,.25);
+      border-top-color:#1d4ed8;
+      border-radius:50%;
+      animation:spin-dark .7s linear infinite;
+      flex-shrink:0;
+    }
+
+    .info-box {
+      background:#f1f5f9; border-radius:8px;
+      padding:11px 13px; font-size:.77rem;
+      color:#475569; margin-top:18px; line-height:1.65;
+    }
+    .info-box strong { color:#1e293b; }
+
+    .resumen-seleccion {
+      font-size:.75rem; color:#64748b;
+      margin-top:8px; min-height:16px;
+    }
+    .resumen-seleccion span { font-weight:600; color:#1e293b; }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="card-header">
+    <div class="icon">📊</div>
+    <h1>Generador de Excel — Instalaciones Android TV</h1>
+    <p>Región Occidente · Datos en tiempo real</p>
+  </div>
+
+  <div class="card-body">
+
+    <div class="section-title">📅 Seleccione la fecha</div>
+    <div class="field">
+      <label>Fecha</label>
+      <input type="date" id="inp-fecha" onchange="onFechaChange()" />
+    </div>
+
+    <div class="filtros-dinamicos">
+      <div class="section-title">🔍 Filtros opcionales</div>
+
+      <div style="margin-bottom:4px;">
+        <div class="ciudades-label" style="margin-bottom:7px;">Aliado</div>
+        <div class="aliados-row" id="aliados-row">
+          <div class="ciudades-loading">
+            <span class="spinner-dark"></span> Cargando aliados...
+          </div>
+        </div>
+      </div>
+
+      <div class="ciudades-header">
+        <div class="ciudades-label">Ciudad</div>
+        <button class="btn-todas-ciudades" onclick="toggleTodasCiudades()">
+          Seleccionar / Limpiar todas
+        </button>
+      </div>
+      <div class="ciudades-grid" id="ciudades-grid">
+        <div class="ciudades-loading">
+          <span class="spinner-dark"></span> Cargando ciudades...
+        </div>
+      </div>
+
+      <div class="resumen-seleccion" id="resumen-sel"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <button class="btn-generate" id="btn-gen" onclick="generarExcel()">
+      <span>📥</span> Generar Excel
+    </button>
+
+    <div class="status" id="status-box">
+      <span id="status-icon"></span>
+      <span id="status-msg"></span>
+    </div>
+
+    <div class="info-box">
+      <strong>✅ El Excel generará dos hojas:</strong><br>
+      • <strong>Instalaciones Android TV</strong>: Tabla con Conectar Tv y Tabasco OC<br>
+      • <strong>Datos Raw</strong>: Datos filtrados (Pendiente + actividades específicas)<br>
+      <br>
+      <strong>💡 Doble click en el número total de Conectar Tv o Tabasco OC</strong><br>
+      para ver el detalle de todas las órdenes de trabajo de ese aliado.
+    </div>
+
+  </div>
+</div>
+
+<script>
+let mapaAliadoCiudades = {};
+let aliadoSeleccionado = null;
+let ciudadesSeleccionadas = new Set();
+let debounceTimer = null;
+
+(function init() {
+  const hoy = new Date();
+  const fmt = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  document.getElementById('inp-fecha').value = fmt(hoy);
+  cargarOpciones();
+})();
+
+function onFechaChange() {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(cargarOpciones, 600);
+}
+
+async function cargarOpciones() {
+  const fecha = document.getElementById('inp-fecha').value;
+
+  document.getElementById('aliados-row').innerHTML =
+    '<div class="ciudades-loading"><span class="spinner-dark"></span> Cargando aliados...</div>';
+  document.getElementById('ciudades-grid').innerHTML =
+    '<div class="ciudades-loading"><span class="spinner-dark"></span> Cargando ciudades...</div>';
+
+  const params = new URLSearchParams();
+  if (fecha) params.append('fecha', fecha);
+
+  try {
+    const resp = await fetch(`http://localhost:5050/opciones?${params}`,
+                              { signal: AbortSignal.timeout(10000) });
+    if (!resp.ok) {
+      const errData = await resp.json();
+      throw new Error(errData.error || `HTTP ${resp.status}`);
+    }
+    mapaAliadoCiudades = await resp.json();
+  } catch(e) {
+    document.getElementById('aliados-row').innerHTML = 
+      `<div class="ciudades-empty" style="color:#e11d48;">❌ Error: ${e.message}</div>`;
+    document.getElementById('ciudades-grid').innerHTML = 
+      '<div class="ciudades-empty">No se pudieron cargar los datos</div>';
+    return;
+  }
+
+  aliadoSeleccionado = null;
+  ciudadesSeleccionadas = new Set();
+
+  renderAliados();
+  renderCiudades();
+}
+
+function renderAliados() {
+  const row = document.getElementById('aliados-row');
+  const aliados = Object.keys(mapaAliadoCiudades);
+
+  if (!aliados.length) {
+    row.innerHTML = '<div class="ciudades-empty">Sin aliados en la fecha seleccionada</div>';
+    return;
+  }
+
+  let html = `<span class="chip-aliado todos ${aliadoSeleccionado === null ? 'active' : ''}"
+    onclick="selectAliado(null)">Todos los aliados</span>`;
+
+  for (const a of aliados) {
+    const label = a.charAt(0) + a.slice(1).toLowerCase();
+    html += `<span class="chip-aliado ${aliadoSeleccionado === a ? 'active' : ''}"
+      onclick="selectAliado('${a.replace(/'/g, "\\'")}')">${label}</span>`;
+  }
+  row.innerHTML = html;
+}
+
+function renderCiudades() {
+  const grid = document.getElementById('ciudades-grid');
+
+  let ciudades = [];
+  if (aliadoSeleccionado === null) {
+    const set = new Set();
+    for (const arr of Object.values(mapaAliadoCiudades)) {
+      arr.forEach(c => set.add(c));
+    }
+    ciudades = [...set].sort();
+  } else {
+    ciudades = (mapaAliadoCiudades[aliadoSeleccionado] || []).sort();
+  }
+
+  if (!ciudades.length) {
+    grid.innerHTML = '<div class="ciudades-empty">Sin ciudades disponibles</div>';
+    actualizarResumen();
+    return;
+  }
+
+  let html = '';
+  for (const c of ciudades) {
+    const activa = ciudadesSeleccionadas.has(c);
+    const label  = c.charAt(0) + c.slice(1).toLowerCase();
+    html += `<span class="chip-ciudad ${activa ? 'active' : ''}"
+      onclick="toggleCiudad('${c.replace(/'/g, "\\'")}')">${label}</span>`;
+  }
+  grid.innerHTML = html;
+  actualizarResumen();
+}
+
+function selectAliado(aliado) {
+  aliadoSeleccionado = aliado;
+  ciudadesSeleccionadas = new Set();
+  renderAliados();
+  renderCiudades();
+}
+
+function toggleCiudad(ciudad) {
+  if (ciudadesSeleccionadas.has(ciudad)) {
+    ciudadesSeleccionadas.delete(ciudad);
+  } else {
+    ciudadesSeleccionadas.add(ciudad);
+  }
+  document.querySelectorAll('.chip-ciudad').forEach(chip => {
+    const c = chip.textContent.trim().toUpperCase();
+    chip.classList.toggle('active', ciudadesSeleccionadas.has(c));
+  });
+  actualizarResumen();
+}
+
+function toggleTodasCiudades() {
+  const chips = document.querySelectorAll('.chip-ciudad');
+  const ciudadesVisibles = [...chips].map(c => c.textContent.trim().toUpperCase());
+
+  const todasActivas = ciudadesVisibles.every(c => ciudadesSeleccionadas.has(c));
+  if (todasActivas) {
+    ciudadesVisibles.forEach(c => ciudadesSeleccionadas.delete(c));
+  } else {
+    ciudadesVisibles.forEach(c => ciudadesSeleccionadas.add(c));
+  }
+  renderCiudades();
+}
+
+function actualizarResumen() {
+  const el = document.getElementById('resumen-sel');
+  const nAliado  = aliadoSeleccionado ? `<span>${aliadoSeleccionado}</span>` : '<span>Todos los aliados</span>';
+  const nCiudad  = ciudadesSeleccionadas.size === 0
+    ? 'todas las ciudades'
+    : `<span>${ciudadesSeleccionadas.size} ciudad${ciudadesSeleccionadas.size > 1 ? 'es' : ''} seleccionada${ciudadesSeleccionadas.size > 1 ? 's' : ''}</span>`;
+  el.innerHTML = `${nAliado} · ${nCiudad}`;
+}
+
+function setStatus(type, icon, msg) {
+  const box = document.getElementById('status-box');
+  box.className = `status show ${type}`;
+  document.getElementById('status-icon').textContent = icon;
+  document.getElementById('status-msg').textContent  = msg;
+}
+
+async function generarExcel() {
+  const btn      = document.getElementById('btn-gen');
+  const fecha = document.getElementById('inp-fecha').value;
+
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span> Generando Excel...';
+  setStatus('info', '⏳', 'Consultando base de datos, por favor espera...');
+
+  const params = new URLSearchParams();
+  if (fecha) params.append('fecha', fecha);
+
+  try {
+    const resp = await fetch(`http://localhost:5050/generar?${params}`, {
+      signal: AbortSignal.timeout(30000)
+    });
+    
+    if (!resp.ok) {
+      const errorText = await resp.text();
+      throw new Error(`Error ${resp.status}: ${errorText}`);
+    }
+
+    const blob = await resp.blob();
+    const url  = URL.createObjectURL(blob);
+    const a    = document.createElement('a');
+    const now  = new Date();
+    const ts   = `${now.getFullYear()}${String(now.getMonth()+1).padStart(2,'0')}${String(now.getDate()).padStart(2,'0')}_${String(now.getHours()).padStart(2,'0')}${String(now.getMinutes()).padStart(2,'0')}`;
+    a.href     = url;
+    a.download = `instalaciones_android_tv_${ts}.xlsx`;
+    document.body.appendChild(a);
+    a.click();
+    URL.revokeObjectURL(url);
+    document.body.removeChild(a);
+
+    setStatus('ok', '✅', '¡Excel generado y descargado correctamente!');
+  } catch(err) {
+    if (err.name === 'TimeoutError' || err.name === 'AbortError') {
+      setStatus('error', '❌', 'Timeout: ¿El servidor Flask está corriendo?');
+    } else if (err.message.includes('Failed to fetch') || err.message.includes('NetworkError')) {
+      setStatus('error', '❌', 'No se puede conectar al servidor. Inicia: python servidor_flask.py');
+    } else {
+      setStatus('error', '❌', err.message);
+    }
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '<span>📥</span> Generar Excel';
+  }
+}
+</script>
+
+</body>
+</html>

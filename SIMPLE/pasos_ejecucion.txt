@@ -1,0 +1,133 @@
+############################################################
+#                                                          #
+#           Documentacion proyecto SIMPLE O&M              #
+#                                                          #
+############################################################
+
+
+#######         PROCESO AUTOMATICO DESDE TABLA ESPEJO       #######
+
+### !! IMPORTANTE !! ###===================================
+
+Verificar el historico de Ots procesadas para comprobar las Ots faltantes o Repetidas, comparar 
+historico(BASE) Vs Base de fibra procesada en cada ejecucion, o las Ots procesadas 
+en la tabla "simple_om" Vs historico(BASE) para determinar las OTs Faltantes en las dos partes.
+
+
+###   PASOS ###  
+
+# 1. Descargar Base de fibra procesada de reporting center, desde la ultima fecha de procesamiento hasta la fecha actual 
+para agregar las OTs nuevas.
+
+# 2. Ordenar la Base de fibra procesada por date  y filtrar en la columna "H" unicamente "OCCIDENTE"
+
+# 3. Copiar contenido en la carpeta ubicada en OTs/BASE/simple_local_base.xlsx , segun las columnas que se encuentran en el archivo:
+    ["ot", "regional", "ciudad/municipio", "aliado", "Ruta de clasificacion"]
+
+# 4. Eliminar los duplicados y seleccionar y copiar esas nuevas OTs restantes.
+
+# 5. Copiar las nuevas OTs al archivo incidentes.xlsx ubicado en la carpeta OTs, no olvidar borrar las anteriores OTs
+    y verificar que la informacion coincida con las columnas y no sobre ninguna informacion por fuera de los campos
+
+# 7. Eliminar los datos anteriores de la tabla "espejo" desde MySQL Workbench, para ello ejecutar consulta 
+    borrar datos de la carpeta consultas o ejecutar "TRUNCATE TABLE ccot.espejo;"
+
+# 6. subir la informacion de la tabla de incidentes a la tabla espejo de la base de datos, para esto se usara
+    el script de python "subir_datos_tb_espejo.py" alojado en la carpeta subir_datos, asegurarse de que la ruta y
+    conexion a la base de datos sean las correctas, no olvidar cerrar el archivo despues de actualizar la informacion.
+
+# 7. Inicializar docker desktop como administrador, y abrir consola de "CMD" como administrador para ejecutar "SIMPLE" desde docker
+    1- listar contenedores con el comando "docker ps -a"
+    2- Iniciar contenedor del simple con id del contenedor, usar el siguiente comando "docker start -ai ID_del_contenedor" 
+
+# 8. Para verificar la informacion que se proceso con el simple se hace por medio de una consulta sql: "SELECT * FROM ccot.simple_om;" 
+
+#######         PROCESO AUTOMATICO / DESDE TABLAS INCIDENTES ANTES VS INCIDENTES        #######
+
+### !! IMPORTANTE !! ###===================================
+
+Se debe tener en cuenta que aun hay errores eventuales causados por el cambio dinamico de Xpath o por elementos como IDs,
+se deben monitorear constantemente los logs en busqueda de errores que no se logren recuperar por completo(que se repitan mas de 2 veces),
+para mayor seguridad a la hora de procesar los datos, hacer comprobaciones eventuales en la tabla de simple_om, en busqueda de datos
+vacios en la columna de TITULO_DE_PLANTILLA.
+###=========================================================
+
+
+##   PASOS   ## 
+
+# 1. analizar la frecuencia de actualizacion entre las tablas "incidentes" vs "incidentes_ant" que suele ser de 10 min en promedio,
+# 2. modificar el script "codigo_simple.py" para que tenga los siguientes cambios con el fin de colocar un buclle o condicional 
+     para actualizar cada 10 min y para limitar las consultas a 4 o 3 con el fin de no exceder el limite de 10 minutos
+     #  modificar la consulta para leer la tabla de incidentes antes vs incidentes
+
+                SELECT
+            ides.`Fecha de creación`,
+            ides.`Orden de trabajo`,
+            ides.`OT WFM`,
+            ides.Descripción,
+            ides.`Tipo de trabajo`,
+            ides.`Ciudad / Municipio`,
+            ides.Aliado,
+            UCASE(ides.Prioridad) AS Prioridad,
+            UCASE(fa.familia) AS Tipo,
+            ides.`Articulo de configuración`,
+            ides.Estado,
+            UCASE(IF(om.Segmento IS NULL, "VALIDAR SEGMENTO", om.Segmento)) AS Segmento
+        FROM
+            ccot.incidentes ides
+        LEFT JOIN
+            ccot.incidentes_ant iant
+        ON
+            ides.`Orden de trabajo` = iant.`Orden de trabajo`
+        LEFT JOIN
+            ccot.familias fa
+        ON
+            ides.`Ruta de clasificación` = fa.`clasificación`
+        LEFT JOIN
+            ccot.`clasificacion_o&m` om
+        ON
+            ides.`Ruta de clasificación` = om.Clasificacion
+        WHERE
+            iant.`Orden de trabajo` IS NULL LIMIT 4;
+
+     # agregar al final una condicional que repita el codigo cada 10 min:
+
+        if __name__ == "__main__":
+            lanzador()
+            schedule.every(15).minutes.do(lanzador)
+            while True:
+                schedule.run_pending()
+                time.sleep(1)
+
+_________________________________________________________________
+
+###     consulta original de tabla espejo (query):
+
+        SELECT
+            esp.`Fecha de creación`,
+            esp.`Orden de trabajo`,
+            esp.`OT WFM`,
+            esp.Descripción,
+            esp.`Tipo de trabajo`,
+            esp.`Ciudad / Municipio`,
+            esp.Aliado,
+            UCASE(esp.Prioridad) AS Prioridad,
+            UCASE(fa.familia) AS Tipo,
+            esp.`Articulo de configuración`,
+            esp.Estado,
+            UCASE(IF(om.Segmento IS NULL, "VALIDAR SEGMENTO", om.Segmento)) AS Segmento
+        FROM
+            ccot.espejo esp
+        LEFT JOIN
+            ccot.familias fa
+        ON
+            esp.`Ruta de clasificación` = fa.`clasificación`
+        LEFT JOIN
+            ccot.`clasificacion_o&m` om
+        ON
+            esp.`Ruta de clasificación` = om.Clasificacion ;
+
+# reemplazando el query y agregando el tiempo de ejecucion programada para repetir las tareas al final del script
+  se puede recrear el simple automatico, tambien se debe comentar la funcion de eliminar las OTs despues de procesarlas,
+  en caso de estar utilizando la consula de las tablas de inicidentes_ant vs incidentes.
+

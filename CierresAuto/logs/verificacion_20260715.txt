@@ -1,0 +1,203 @@
+07:15:27 | ============================================================
+07:15:27 | INICIANDO VERIFICACIÓN DE CIERRES
+07:15:27 | ============================================================
+07:15:27 | Día: Wednesday 15/07/2026
+07:15:27 | Fechas a verificar: 14/07/2026
+07:15:31 | Error inesperado: (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', "Microsoft Excel no puede obtener acceso al archivo 'D:\\OneDrive - Comunicacion Celular S.A.- Comcel S.A\\Escritorio\\cierres X tipo de trabajo - copia.xlsx'. Puede haber varios motivos:\n\n• El nombre o la ruta del archivo no existen.\n• Otro programa está usando el archivo.\n• El libro que está intentando guardar tiene el mismo nombre que otro libro que está abierto en estos momentos.", 'xlmain11.chm', 0, -2146827284), None)
+Traceback (most recent call last):
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 505, in main
+    excel, wb = abrir_excel_oculto(RUTA_EXCEL)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 96, in abrir_excel_oculto
+    wb = excel.Workbooks.Open(
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "<COMObject <unknown>>", line 5, in Open
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', "Microsoft Excel no puede obtener acceso al archivo 'D:\\OneDrive - Comunicacion Celular S.A.- Comcel S.A\\Escritorio\\cierres X tipo de trabajo - copia.xlsx'. Puede haber varios motivos:\n\n• El nombre o la ruta del archivo no existen.\n• Otro programa está usando el archivo.\n• El libro que está intentando guardar tiene el mismo nombre que otro libro que está abierto en estos momentos.", 'xlmain11.chm', 0, -2146827284), None)
+07:15:32 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Miércoles 15/07/2026
+  Ejecutado: 15/07/2026 07:15:32
+  Fechas esperadas: 14/07/2026
+=================================================================
+
+  HOJA: GENERAL
+  ESTADO: ⚠️ ERROR
+  Detalle: (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', "Microsoft Excel no puede obtener acceso al archivo 'D:\\OneDrive - Comunicacion Celular S.A.- Comcel S.A\\Escritorio\\cierres X tipo de trabajo - copia.xlsx'. Puede haber varios motivos:\n\n• El nombre o la ruta del archivo no existen.\n• Otro programa está usando el archivo.\n• El libro que está intentando guardar tiene el mismo nombre que otro libro que está abierto en estos momentos.", 'xlmain11.chm', 0, -2146827284), None)
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ❌ PROBLEMAS EN: GENERAL
+=================================================================
+
+07:15:32 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260715.txt
+07:15:32 | RESUMEN: ❌ PROBLEMAS EN: GENERAL
+07:15:32 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+07:15:32 | Enviando notificación por WhatsApp...
+07:16:46 | ============================================================
+07:16:46 | INICIANDO VERIFICACIÓN DE CIERRES
+07:16:46 | ============================================================
+07:16:46 | Día: Wednesday 15/07/2026
+07:16:46 | Fechas a verificar: 14/07/2026
+07:16:49 | Error inesperado: (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', "Microsoft Excel no puede obtener acceso al archivo 'D:\\OneDrive - Comunicacion Celular S.A.- Comcel S.A\\Escritorio\\cierres X tipo de trabajo - copia.xlsx'. Puede haber varios motivos:\n\n• El nombre o la ruta del archivo no existen.\n• Otro programa está usando el archivo.\n• El libro que está intentando guardar tiene el mismo nombre que otro libro que está abierto en estos momentos.", 'xlmain11.chm', 0, -2146827284), None)
+Traceback (most recent call last):
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 505, in main
+    excel, wb = abrir_excel_oculto(RUTA_EXCEL)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 96, in abrir_excel_oculto
+    wb = excel.Workbooks.Open(
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "<COMObject <unknown>>", line 5, in Open
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', "Microsoft Excel no puede obtener acceso al archivo 'D:\\OneDrive - Comunicacion Celular S.A.- Comcel S.A\\Escritorio\\cierres X tipo de trabajo - copia.xlsx'. Puede haber varios motivos:\n\n• El nombre o la ruta del archivo no existen.\n• Otro programa está usando el archivo.\n• El libro que está intentando guardar tiene el mismo nombre que otro libro que está abierto en estos momentos.", 'xlmain11.chm', 0, -2146827284), None)
+07:16:49 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Miércoles 15/07/2026
+  Ejecutado: 15/07/2026 07:16:49
+  Fechas esperadas: 14/07/2026
+=================================================================
+
+  HOJA: GENERAL
+  ESTADO: ⚠️ ERROR
+  Detalle: (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', "Microsoft Excel no puede obtener acceso al archivo 'D:\\OneDrive - Comunicacion Celular S.A.- Comcel S.A\\Escritorio\\cierres X tipo de trabajo - copia.xlsx'. Puede haber varios motivos:\n\n• El nombre o la ruta del archivo no existen.\n• Otro programa está usando el archivo.\n• El libro que está intentando guardar tiene el mismo nombre que otro libro que está abierto en estos momentos.", 'xlmain11.chm', 0, -2146827284), None)
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ❌ PROBLEMAS EN: GENERAL
+=================================================================
+
+07:16:49 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260715.txt
+07:16:49 | RESUMEN: ❌ PROBLEMAS EN: GENERAL
+07:16:49 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+07:16:49 | Enviando notificación por WhatsApp...
+07:35:55 | ============================================================
+07:35:55 | INICIANDO VERIFICACIÓN DE CIERRES
+07:35:55 | ============================================================
+07:35:55 | Día: Wednesday 15/07/2026
+07:35:55 | Fechas a verificar: 14/07/2026
+07:36:04 | Excel abierto en segundo plano: cierres X tipo de trabajo.xlsx
+07:36:04 | Lanzando Refresh All (esto tarda entre 2 y 5 minutos)...
+07:36:22 |   Refrescando... (0s transcurridos)
+07:36:27 |   Refrescando... (5s transcurridos)
+07:36:33 |   Refrescando... (10s transcurridos)
+07:36:38 |   Refrescando... (15s transcurridos)
+07:36:43 |   Refrescando... (20s transcurridos)
+07:36:48 |   Refrescando... (25s transcurridos)
+07:36:53 |   Refrescando... (30s transcurridos)
+07:36:58 |   Refrescando... (35s transcurridos)
+07:37:03 |   Refrescando... (40s transcurridos)
+07:37:08 |   Refrescando... (45s transcurridos)
+07:37:13 |   Refrescando... (50s transcurridos)
+07:37:18 |   Refrescando... (55s transcurridos)
+07:37:23 |   Refrescando... (60s transcurridos)
+07:37:28 |   Refrescando... (65s transcurridos)
+07:37:33 |   Refrescando... (70s transcurridos)
+07:37:38 |   Refrescando... (75s transcurridos)
+07:37:43 |   Refrescando... (80s transcurridos)
+07:37:48 |   Refrescando... (85s transcurridos)
+07:37:53 |   Refrescando... (90s transcurridos)
+07:37:58 |   Refrescando... (95s transcurridos)
+07:38:03 |   Refrescando... (100s transcurridos)
+07:38:08 |   Refrescando... (105s transcurridos)
+07:38:13 |   Refrescando... (110s transcurridos)
+07:38:18 |   Refrescando... (115s transcurridos)
+07:38:23 |   Refrescando... (120s transcurridos)
+07:38:28 |   Refrescando... (125s transcurridos)
+07:38:33 |   Refrescando... (130s transcurridos)
+07:38:38 |   Refrescando... (135s transcurridos)
+07:38:43 |   Refrescando... (140s transcurridos)
+07:38:48 |   Refrescando... (145s transcurridos)
+07:38:53 |   Refrescando... (150s transcurridos)
+07:38:58 |   Refrescando... (156s transcurridos)
+07:39:03 |   Refrescando... (161s transcurridos)
+07:39:08 |   Refrescando... (166s transcurridos)
+07:39:13 |   Refrescando... (171s transcurridos)
+07:39:19 |   Refrescando... (177s transcurridos)
+07:39:24 |   Refrescando... (182s transcurridos)
+07:39:29 |   Refrescando... (187s transcurridos)
+07:39:35 |   Refrescando... (192s transcurridos)
+07:39:40 |   Refrescando... (197s transcurridos)
+07:39:45 |   Refrescando... (202s transcurridos)
+07:39:50 |   Refrescando... (207s transcurridos)
+07:39:55 |   Refrescando... (212s transcurridos)
+07:40:00 |   Refrescando... (217s transcurridos)
+07:40:05 |   Refrescando... (222s transcurridos)
+07:40:10 |   Refrescando... (228s transcurridos)
+07:40:15 |   Refrescando... (233s transcurridos)
+07:40:20 |   Refrescando... (238s transcurridos)
+07:40:25 |   Refrescando... (243s transcurridos)
+07:40:30 |   Refrescando... (248s transcurridos)
+07:40:36 |   Refrescando... (253s transcurridos)
+07:40:42 |   Refrescando... (259s transcurridos)
+07:40:50 |   Refrescando... (268s transcurridos)
+07:40:56 |   Refrescando... (273s transcurridos)
+07:41:02 |   Refrescando... (279s transcurridos)
+07:41:07 |   Refrescando... (285s transcurridos)
+07:41:12 |   Refrescando... (290s transcurridos)
+07:41:17 |   Refrescando... (295s transcurridos)
+07:41:22 |   Refrescando... (300s transcurridos)
+07:41:27 |   Refrescando... (305s transcurridos)
+07:41:32 |   Refrescando... (310s transcurridos)
+07:41:37 |   Refrescando... (315s transcurridos)
+07:41:42 |   Refrescando... (320s transcurridos)
+07:41:47 |   Refrescando... (325s transcurridos)
+07:41:52 |   Refrescando... (330s transcurridos)
+07:41:57 |   Refrescando... (335s transcurridos)
+07:42:02 |   Refrescando... (340s transcurridos)
+07:42:07 |   Refrescando... (345s transcurridos)
+07:42:13 |   Refrescando... (350s transcurridos)
+07:42:18 |   Refrescando... (355s transcurridos)
+07:42:23 | Refresh no terminó en 360s — continuando de todas formas.
+07:42:23 | El refresh puede no haber completado — revisando datos de todas formas.
+07:42:23 | 
+[1/3] Verificando hoja: RR
+07:42:48 |   → INCORRECTO: La fecha más reciente en la tabla es 13/07/2026, pero se esperaba 14/07/2026. Faltan 1 día(s) de cierre.
+07:42:48 | 
+[2/3] Verificando hoja: WFM
+07:42:56 | Error inesperado: (-2147418111, 'La llamada fue rechazada por el destinatario.', None, None)
+Traceback (most recent call last):
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 522, in main
+    res_wfm = verificar_hoja(ws_wfm, "WFM", "Fecha", fechas_esperadas)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 267, in verificar_hoja
+    valores = leer_valores_columna(ws, col_idx, fila_enc)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\verificar_cierres.py", line 191, in leer_valores_columna
+    val = ws.Cells(fila, col_idx).Value
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\38518871\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32com\client\dynamic.py", line 620, in __getattr__
+    ret = self._oleobj_.Invoke(retEntry.dispid, 0, invoke_type, 1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.com_error: (-2147418111, 'La llamada fue rechazada por el destinatario.', None, None)
+07:43:08 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Miércoles 15/07/2026
+  Ejecutado: 15/07/2026 07:43:08
+  Fechas esperadas: 14/07/2026
+=================================================================
+
+  HOJA: RR
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 13/07/2026
+  Detalle: La fecha más reciente en la tabla es 13/07/2026, pero se esperaba 14/07/2026. Faltan 1 día(s) de cierre.
+  Fechas faltantes: 14/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: GENERAL
+  ESTADO: ⚠️ ERROR
+  Detalle: (-2147418111, 'La llamada fue rechazada por el destinatario.', None, None)
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ❌ PROBLEMAS EN: RR, GENERAL
+=================================================================
+
+07:43:08 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260715.txt
+07:43:08 | RESUMEN: ❌ PROBLEMAS EN: RR, GENERAL
+07:43:08 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+07:43:08 | Enviando notificación por WhatsApp...

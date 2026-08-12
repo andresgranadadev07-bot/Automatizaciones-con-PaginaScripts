@@ -1,0 +1,32 @@
+############################################################
+#                                                          #
+#           Documentacion proyecto SIMPLE O&M              #
+#                                                          #
+############################################################
+
+#######                 ! IMPORTANTE !               #######
+____________________________________________________________
+# Antes de crear el contedor se debe asegurar que la tabla 
+  "espejo" de la base de datos este actualizadad con la informacion actual, 
+  ya que hara la ejecucion del simple al terminar de construir el contenedor,
+  procesando las OTs de la tabla "espejo" y arrojando el resultado en la tabla 
+  "simple_om" de la base de datos.
+____________________________________________________________
+
+#######         CREACION CONTENEDOR DOCKER           #######
+
+###     PASOS
+
+# 1. Ejecutar docker desktop como administrador
+
+# 2. Ejecutar "CMD" como adminstrador
+# 3. En la consola de "CMD" dirijirse a lla ruta de la carpeta actual 
+     con el comando "cd" + "la ruta de la carpeta actual"
+
+     Ejemplo = C:\Users\TuUsuario\Documents\MiProyecto
+
+# 4. Ejecutar el comando "docker-compose up" o tambien "docker-compose up --build" estando dentro de la ruta 
+     la cual contiene Dockerfile y/o docker-compose.yml
+
+# 5. Para inicializar el contenedor se ejecuta el comando "docker start -ai ID_DEL CONTENEDOR",si ya se ah creado el contenedor
+

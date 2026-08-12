@@ -1,0 +1,67 @@
+08:22:02 | ============================================================
+08:22:02 | INICIANDO VERIFICACIÓN DE CIERRES
+08:22:02 | ============================================================
+08:22:02 | Día: Thursday 06/08/2026
+08:22:02 | Fechas a verificar: 05/08/2026
+08:22:18 | Excel abierto en segundo plano: cierres X tipo de trabajo.xlsx
+08:22:18 | Lanzando Refresh All (esto tarda entre 2 y 5 minutos)...
+08:22:56 |   Refresh completado en ~28s
+08:23:06 | 
+[1/3] Verificando hoja: RR
+08:23:50 |   → INCORRECTO: La fecha más reciente en la tabla es 03/08/2026, pero se esperaba 05/08/2026. Faltan 2 día(s) de cierre.
+08:23:50 | 
+[2/3] Verificando hoja: WFM
+08:24:22 |   → INCORRECTO: La fecha más reciente en la tabla es 04/08/2026, pero se esperaba 05/08/2026. Faltan 1 día(s) de cierre.
+08:24:22 | 
+[3/3] Verificando hoja: Marcaciones
+08:24:39 |   → INCORRECTO: La fecha más reciente en la tabla es 20260804, pero se esperaba 20260805. Faltan 1 día(s) de cierre.
+08:24:40 | 
+Archivo guardado.
+08:24:50 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Jueves 06/08/2026
+  Ejecutado: 06/08/2026 08:24:50
+  Fechas esperadas: 05/08/2026
+=================================================================
+
+  HOJA: RR
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 03/08/2026
+  Detalle: La fecha más reciente en la tabla es 03/08/2026, pero se esperaba 05/08/2026. Faltan 2 día(s) de cierre.
+  Fechas faltantes: 05/08/2026
+
+-----------------------------------------------------------------
+
+  HOJA: WFM
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 04/08/2026
+  Detalle: La fecha más reciente en la tabla es 04/08/2026, pero se esperaba 05/08/2026. Faltan 1 día(s) de cierre.
+  Fechas faltantes: 05/08/2026
+
+-----------------------------------------------------------------
+
+  HOJA: Marcaciones
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 20260804
+  Detalle: La fecha más reciente en la tabla es 20260804, pero se esperaba 20260805. Faltan 1 día(s) de cierre.
+  Fechas faltantes: 20260805
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ❌ PROBLEMAS EN: RR, WFM, Marcaciones
+=================================================================
+
+08:24:50 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260806.txt
+08:24:50 | RESUMEN: ❌ PROBLEMAS EN: RR, WFM, Marcaciones
+08:24:50 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+08:24:56 | Resultados enviados al panel.
+08:24:56 | 
+⚠ PROBLEMAS EN: RR, WFM, Marcaciones
+08:24:56 | 
+Enviando correo de notificación...
+08:25:41 | ✅ Correo enviado a: diana.aristizabalg@claro.com.co
+08:25:41 | ✅ Correo enviado correctamente.
+08:25:41 | 
+✅ Proceso finalizado.

@@ -1,0 +1,133 @@
+07:11:23 | ============================================================
+07:11:23 | INICIANDO VERIFICACIÓN DE CIERRES
+07:11:23 | ============================================================
+07:11:23 | Día: Tuesday 07/07/2026
+07:11:23 | Fechas a verificar: 06/07/2026
+07:11:27 | Excel abierto en segundo plano: cierres X tipo de trabajo - copia.xlsx
+07:11:27 | Lanzando Refresh All (esto tarda entre 2 y 5 minutos)...
+07:11:39 |   Refrescando... (0s transcurridos)
+07:11:44 |   Refrescando... (5s transcurridos)
+07:11:49 |   Refrescando... (10s transcurridos)
+07:11:54 |   Refrescando... (15s transcurridos)
+07:11:59 |   Refrescando... (20s transcurridos)
+07:12:04 |   Refrescando... (25s transcurridos)
+07:12:09 |   Refrescando... (30s transcurridos)
+07:12:14 |   Refrescando... (35s transcurridos)
+07:12:19 |   Refrescando... (40s transcurridos)
+07:12:24 |   Refrescando... (45s transcurridos)
+07:12:29 |   Refrescando... (50s transcurridos)
+07:12:34 |   Refrescando... (55s transcurridos)
+07:12:40 |   Refrescando... (60s transcurridos)
+07:12:45 |   Refrescando... (65s transcurridos)
+07:12:50 |   Refrescando... (70s transcurridos)
+07:12:55 |   Refrescando... (75s transcurridos)
+07:13:00 |   Refrescando... (80s transcurridos)
+07:13:05 |   Refrescando... (85s transcurridos)
+07:13:10 |   Refrescando... (90s transcurridos)
+07:13:15 |   Refrescando... (95s transcurridos)
+07:13:20 |   Refrescando... (100s transcurridos)
+07:13:25 |   Refrescando... (105s transcurridos)
+07:13:30 |   Refrescando... (110s transcurridos)
+07:13:35 |   Refrescando... (115s transcurridos)
+07:13:40 |   Refrescando... (120s transcurridos)
+07:13:45 |   Refrescando... (125s transcurridos)
+07:13:50 |   Refrescando... (130s transcurridos)
+07:13:55 |   Refrescando... (135s transcurridos)
+07:14:00 |   Refrescando... (140s transcurridos)
+07:14:05 |   Refrescando... (145s transcurridos)
+07:14:10 |   Refrescando... (150s transcurridos)
+07:14:15 |   Refrescando... (155s transcurridos)
+07:14:20 |   Refrescando... (160s transcurridos)
+07:14:25 |   Refrescando... (165s transcurridos)
+07:14:30 |   Refrescando... (170s transcurridos)
+07:14:35 |   Refrescando... (175s transcurridos)
+07:14:40 |   Refrescando... (180s transcurridos)
+07:14:45 |   Refrescando... (185s transcurridos)
+07:14:50 |   Refrescando... (190s transcurridos)
+07:14:55 |   Refrescando... (195s transcurridos)
+07:15:00 |   Refrescando... (200s transcurridos)
+07:15:05 |   Refrescando... (205s transcurridos)
+07:15:10 |   Refrescando... (210s transcurridos)
+07:15:15 |   Refrescando... (215s transcurridos)
+07:15:20 |   Refrescando... (220s transcurridos)
+07:15:25 |   Refrescando... (225s transcurridos)
+07:15:30 |   Refrescando... (230s transcurridos)
+07:15:35 |   Refrescando... (235s transcurridos)
+07:15:40 |   Refrescando... (240s transcurridos)
+07:15:45 |   Refrescando... (245s transcurridos)
+07:15:50 |   Refrescando... (250s transcurridos)
+07:15:59 |   Refresh completado en ~260s
+07:16:09 | 
+[1/3] Verificando hoja: RR
+07:16:19 |   → CORRECTO: Todas las fechas esperadas están presentes: 06/07/2026.
+07:16:19 | 
+[2/3] Verificando hoja: WFM
+07:16:29 |   → CORRECTO: Todas las fechas esperadas están presentes: 06/07/2026.
+07:16:29 | 
+[3/3] Verificando hoja: Marcaciones
+07:16:35 |   → CORRECTO: Todas las fechas esperadas están presentes: 20260706.
+07:16:36 | 
+Archivo guardado.
+07:16:38 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Martes 07/07/2026
+  Ejecutado: 07/07/2026 07:16:38
+  Fechas esperadas: 06/07/2026
+=================================================================
+
+  HOJA: RR
+  ESTADO: ✅ CORRECTO
+  Fecha más reciente en tabla: 06/07/2026
+  Detalle: Todas las fechas esperadas están presentes: 06/07/2026.
+  Fechas OK: 06/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: WFM
+  ESTADO: ✅ CORRECTO
+  Fecha más reciente en tabla: 06/07/2026
+  Detalle: Todas las fechas esperadas están presentes: 06/07/2026.
+  Fechas OK: 06/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: Marcaciones
+  ESTADO: ✅ CORRECTO
+  Fecha más reciente en tabla: 20260706
+  Detalle: Todas las fechas esperadas están presentes: 20260706.
+  Fechas OK: 20260706
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ✅ TODOS LOS CIERRES ESTÁN CORRECTOS
+=================================================================
+
+07:16:38 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260707.txt
+07:16:38 | RESUMEN: ✅ TODOS LOS CIERRES ESTÁN CORRECTOS
+07:16:38 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+07:16:38 | Enviando notificación por WhatsApp...
+07:18:55 | ✅ WhatsApp enviado correctamente.
+07:18:55 |   [node] 🚀 Iniciando WhatsApp Bot...
+07:18:55 |   [node] ✅ Sesión autenticada.
+07:18:55 |   [node] ✅ WhatsApp conectado!
+07:18:55 |   [node] 
+07:18:55 |   [node] 📨 Mensaje a enviar:
+07:18:55 |   [node] ✅ *VERIFICACIÓN DE CIERRES* - 07/07/2026
+07:18:55 |   [node] 
+07:18:55 |   [node] 📊 *Estado:* CORRECTO
+07:18:55 |   [node] 
+07:18:55 |   [node] 📅 *Fechas verificadas:* 06/07/2026
+07:18:55 |   [node] 
+07:18:55 |   [node] ✨ Todos los cierres están al día.
+07:18:55 |   [node] 
+07:18:55 |   [node] 🤖 *Automatización de Cierres*
+07:18:55 |   [node] 
+07:18:55 |   [node] 📱 Enviando a ID: 573134942436@c.us
+07:18:55 |   [node] ✅ Mensaje enviado! ID: true_229574742962394@lid_3EB02BF05639042BCA2A68
+07:18:55 |   [node] 🗑️ JSON eliminado.
+07:18:55 |   [node] 
+07:18:55 |   [node] 🎉 ¡Listo! Revisá tu WhatsApp.
+07:18:55 | 
+✅ Proceso finalizado.

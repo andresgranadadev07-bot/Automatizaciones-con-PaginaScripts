@@ -1,0 +1,138 @@
+12:05:37 | ============================================================
+12:05:37 | INICIANDO VERIFICACIÓN DE CIERRES
+12:05:37 | ============================================================
+12:05:37 | Día: Wednesday 22/07/2026
+12:05:37 | Fechas a verificar: 21/07/2026
+12:05:44 | Excel abierto en segundo plano: cierres X tipo de trabajo.xlsx
+12:05:44 | Lanzando Refresh All (esto tarda entre 2 y 5 minutos)...
+12:06:02 |   Refrescando... (0s transcurridos)
+12:06:07 |   Refrescando... (5s transcurridos)
+12:06:12 |   Refrescando... (10s transcurridos)
+12:06:17 |   Refrescando... (15s transcurridos)
+12:06:22 |   Refrescando... (20s transcurridos)
+12:06:27 |   Refrescando... (25s transcurridos)
+12:06:32 |   Refrescando... (30s transcurridos)
+12:06:37 |   Refrescando... (35s transcurridos)
+12:06:42 |   Refrescando... (40s transcurridos)
+12:06:47 |   Refrescando... (45s transcurridos)
+12:06:52 |   Refrescando... (50s transcurridos)
+12:06:57 |   Refrescando... (55s transcurridos)
+12:07:02 |   Refrescando... (60s transcurridos)
+12:07:07 |   Refrescando... (65s transcurridos)
+12:07:12 |   Refrescando... (70s transcurridos)
+12:07:17 |   Refrescando... (75s transcurridos)
+12:07:22 |   Refrescando... (80s transcurridos)
+12:07:27 |   Refrescando... (85s transcurridos)
+12:07:32 |   Refrescando... (90s transcurridos)
+12:07:37 |   Refrescando... (95s transcurridos)
+12:07:42 |   Refrescando... (100s transcurridos)
+12:07:47 |   Refrescando... (105s transcurridos)
+12:07:52 |   Refrescando... (110s transcurridos)
+12:07:57 |   Refrescando... (115s transcurridos)
+12:08:02 |   Refrescando... (120s transcurridos)
+12:08:07 |   Refrescando... (125s transcurridos)
+12:08:12 |   Refrescando... (130s transcurridos)
+12:08:17 |   Refrescando... (135s transcurridos)
+12:08:22 |   Refrescando... (140s transcurridos)
+12:08:27 |   Refrescando... (145s transcurridos)
+12:08:32 |   Refrescando... (150s transcurridos)
+12:08:37 |   Refrescando... (155s transcurridos)
+12:08:42 |   Refrescando... (160s transcurridos)
+12:08:47 |   Refrescando... (165s transcurridos)
+12:08:52 |   Refrescando... (170s transcurridos)
+12:08:57 |   Refrescando... (175s transcurridos)
+12:09:02 |   Refrescando... (180s transcurridos)
+12:09:07 |   Refrescando... (185s transcurridos)
+12:09:12 |   Refrescando... (190s transcurridos)
+12:09:17 |   Refrescando... (195s transcurridos)
+12:09:22 |   Refrescando... (200s transcurridos)
+12:09:27 |   Refrescando... (205s transcurridos)
+12:09:32 |   Refrescando... (210s transcurridos)
+12:09:37 |   Refrescando... (215s transcurridos)
+12:09:42 |   Refrescando... (220s transcurridos)
+12:09:47 |   Refrescando... (225s transcurridos)
+12:09:52 |   Refrescando... (230s transcurridos)
+12:09:57 |   Refrescando... (235s transcurridos)
+12:10:02 |   Refrescando... (240s transcurridos)
+12:10:07 |   Refrescando... (245s transcurridos)
+12:10:12 |   Refrescando... (250s transcurridos)
+12:10:17 |   Refrescando... (255s transcurridos)
+12:10:23 |   Refrescando... (260s transcurridos)
+12:10:28 |   Refrescando... (265s transcurridos)
+12:10:33 |   Refrescando... (270s transcurridos)
+12:10:38 |   Refrescando... (275s transcurridos)
+12:10:43 |   Refrescando... (280s transcurridos)
+12:10:48 |   Refrescando... (285s transcurridos)
+12:10:53 |   Refrescando... (290s transcurridos)
+12:10:58 |   Refrescando... (295s transcurridos)
+12:11:03 |   Refrescando... (300s transcurridos)
+12:11:08 |   Refrescando... (305s transcurridos)
+12:11:13 |   Refrescando... (310s transcurridos)
+12:11:18 |   Refrescando... (315s transcurridos)
+12:11:23 |   Refrescando... (320s transcurridos)
+12:11:28 |   Refrescando... (325s transcurridos)
+12:11:33 |   Refrescando... (330s transcurridos)
+12:11:38 |   Refrescando... (335s transcurridos)
+12:11:43 |   Refrescando... (341s transcurridos)
+12:11:48 |   Refrescando... (346s transcurridos)
+12:11:53 |   Refrescando... (351s transcurridos)
+12:11:58 |   Refrescando... (356s transcurridos)
+12:12:03 | Refresh no terminó en 360s — continuando de todas formas.
+12:12:03 | El refresh puede no haber completado — revisando datos de todas formas.
+12:12:03 | 
+[1/3] Verificando hoja: RR
+12:12:12 |   → INCORRECTO: La fecha más reciente en la tabla es 13/07/2026, pero se esperaba 21/07/2026. Faltan 8 día(s) de cierre.
+12:12:12 | 
+[2/3] Verificando hoja: WFM
+12:12:30 |   → INCORRECTO: La fecha más reciente en la tabla es 14/07/2026, pero se esperaba 21/07/2026. Faltan 7 día(s) de cierre.
+12:12:30 | 
+[3/3] Verificando hoja: Marcaciones
+12:12:39 |   → INCORRECTO: La fecha más reciente en la tabla es 20260713, pero se esperaba 20260721. Faltan 8 día(s) de cierre.
+12:12:42 | 
+Archivo guardado.
+12:12:49 | Excel cerrado correctamente.
+=================================================================
+  VERIFICACIÓN DE CIERRES — Miércoles 22/07/2026
+  Ejecutado: 22/07/2026 12:12:49
+  Fechas esperadas: 21/07/2026
+=================================================================
+
+  HOJA: RR
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 13/07/2026
+  Detalle: La fecha más reciente en la tabla es 13/07/2026, pero se esperaba 21/07/2026. Faltan 8 día(s) de cierre.
+  Fechas faltantes: 21/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: WFM
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 14/07/2026
+  Detalle: La fecha más reciente en la tabla es 14/07/2026, pero se esperaba 21/07/2026. Faltan 7 día(s) de cierre.
+  Fechas faltantes: 21/07/2026
+
+-----------------------------------------------------------------
+
+  HOJA: Marcaciones
+  ESTADO: ❌ INCORRECTO
+  Fecha más reciente en tabla: 20260713
+  Detalle: La fecha más reciente en la tabla es 20260713, pero se esperaba 20260721. Faltan 8 día(s) de cierre.
+  Fechas faltantes: 20260721
+
+-----------------------------------------------------------------
+
+=================================================================
+  RESUMEN: ❌ PROBLEMAS EN: RR, WFM, Marcaciones
+=================================================================
+
+12:12:49 | 
+Log guardado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\logs\verificacion_20260722.txt
+12:12:49 | RESUMEN: ❌ PROBLEMAS EN: RR, WFM, Marcaciones
+12:12:49 | JSON exportado: D:\OneDrive - Comunicacion Celular S.A.- Comcel S.A\Escritorio\AutsAndres\CierresAuto\resultado_cierres.json
+12:12:49 | 
+⚠ PROBLEMAS EN: RR, WFM, Marcaciones — esperando confirmación para enviar correo.
+12:12:49 | 
+✅ Proceso finalizado. Usa el dashboard para confirmar el envío del correo.
+12:25:30 | Modo: solo envío de correo
+12:25:30 |   Excel adjuntado: cierres X tipo de trabajo.xlsx
+12:25:31 | ✅ Correo enviado a: diana.aristizabalg@claro.com.co

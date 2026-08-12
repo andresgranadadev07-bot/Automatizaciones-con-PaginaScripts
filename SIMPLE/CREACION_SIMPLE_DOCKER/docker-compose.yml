@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  simple_app:
+    build: .
+    container_name: simple_app_container
+    network_mode: "host"
+    environment:
+      DB_USER: ccot
+      DB_PASSWORD: ccot
+      DB_HOST: 10.108.34.32
+      DB_PORT: 33063
+      DB_NAME: ccot
+    tty: true
+    stdin_open: true
+    
